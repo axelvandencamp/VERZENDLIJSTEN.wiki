@@ -52,7 +52,7 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * `aanmaak_datum._AV_temp_nieuweleden` moet vergeleken worden met de datum dat het NPblad ter beschikking was. **OPGELET:** dit is niet de datum dat de verzendlijst voor het NPblad werd aangemaakt: 
 * * * we gaan ervan uit dat de nieuwe leden na die datum het blad in hun welkomstpakket kregen `toevoeging._AV_temp_nazendingenopvolging` wordt in dat geval op `now()::date -1` gezet; 
 * * * indien het nieuwe leden van voor die datum betreft moet het nog opgestuurd worden;  `toevoeging._AV_temp_nazendingenopvolging` wordt in dat geval op `now()::date` gezet
-
+![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/insert%20_av_temp_nieuweleden.jpg)
 
 * op basis van settings in _av_myvar en de data uit `_av_temp_nieuweleden`
 * nieuwe leden na verschijnen NPblad aanduiden als blad OK
