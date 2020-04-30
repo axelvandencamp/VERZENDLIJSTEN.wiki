@@ -68,6 +68,7 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * * `_AV_temp_nazendingenopvolging.npblad1` = 1
 * * * `_AV_temp_nazendingenopvolging.npblad2` = 1
 * * * `_AV_temp_nazendingenopvolging.toevoeging` = `now()::date`
+![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/insert%20recente%20leden.jpg)
 ### UPDATE: `_AV_temp_nazendingenopvolging` met huidige leden
 * voor nazendingen van NPBlad1 (`_AV_myvar.npblad` = 1):
 * * indien het lidnummer reeds bestaat in `_AV_temp_nazendingenopvolging` en `_AV_temp_nazendingenopvolging.npblad1` = 0
@@ -86,6 +87,7 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * * `_AV_temp_nazendingenopvolging.toevoeging` = `now()::date`
 * * indien het lidnummer reeds bestaat in `_AV_temp_nazendingenopvolging` en `_AV_temp_nazendingenopvolging.npblad2` = 0
 * * * negeren
+![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/update%20recente%20leden.jpg)
 
 
 
