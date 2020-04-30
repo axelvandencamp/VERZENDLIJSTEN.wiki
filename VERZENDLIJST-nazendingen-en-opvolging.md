@@ -91,6 +91,8 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * * negeren
 
 ![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/update%20recente%20leden.jpg)
+### EXPORT: verzendlijst
+### EXPORT: `_AV_temp_nazendingenopvolging` + overschrijven upload file
 
 
 
