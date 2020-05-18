@@ -46,14 +46,15 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * data uit het totaal bestand van de verwerking van de nieuwe leden importeren
 * in `_AV_temp_nieuweleden`
 ### UPDATE: `_AV_temp_nazendingenopvolging` met de nieuwe leden `_AV_temp_nieuweleden`
-* indien `lidnummer._AV_temp_nieuweleden` reeds bestaat in `_AV_temp_nazendingenopvolging` negeren
+* alle huidige leden: actief, niet overleden en huidige lidmaatschap status IN ('paid','free','invoiced')
+* adres status <> 'adres verkeerd' en geen magazine gewenst niet waar
+indien `lidnummer._AV_temp_nieuweleden` reeds bestaat in `_AV_temp_nazendingenopvolging` negeren
 * indien `lidnummer._AV_temp_nieuweleden` nog niet bestaat in `_AV_temp_nazendingenopvolging` het lidnummer toevoegen 
 * * op basis van het veld `aanmaak_datum._AV_temp_nieuweleden` bepalen of het blad nog moet verstuurd worden
 * * `aanmaak_datum._AV_temp_nieuweleden` moet vergeleken worden met de datum dat het NPblad ter beschikking was. **OPGELET:** dit is niet de datum dat de verzendlijst voor het NPblad werd aangemaakt: 
 * * * we gaan ervan uit dat de nieuwe leden na die datum het blad in hun welkomstpakket kregen `toevoeging._AV_temp_nazendingenopvolging` wordt in dat geval op `now()::date -1` gezet; 
 * * * indien het nieuwe leden van voor die datum betreft moet het nog opgestuurd worden;  `toevoeging._AV_temp_nazendingenopvolging` wordt in dat geval op `now()::date` gezet
 
-![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/insert%20_av_temp_nieuweleden.jpg)
 ### INSERT: `_AV_temp_nazendingenopvolging` met huidige leden
 * voor nazendingen van NPBlad1 (`_AV_myvar.npblad` = 1): een lidnummer dat wordt toegevoegd moet altijd NP blad 1 nog krijgen.
 * * indien het lidnummer reeds bestaat in `_AV_temp_nazendingenopvolging` negeren
@@ -70,7 +71,10 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * * `_AV_temp_nazendingenopvolging.npblad2` = 1
 * * * `_AV_temp_nazendingenopvolging.toevoeging` = `now()::date`
 
-![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/insert%20recente%20leden.jpg)
+ook hier enkel voor 
+* alle huidige leden: actief, niet overleden en huidige lidmaatschap status IN ('paid','free','invoiced')
+* adres status <> 'adres verkeerd' en geen magazine gewenst niet waar
+
 ### UPDATE: `_AV_temp_nazendingenopvolging` met huidige leden
 * voor nazendingen van NPBlad1 (`_AV_myvar.npblad` = 1):
 * * indien het lidnummer reeds bestaat in `_AV_temp_nazendingenopvolging` en `_AV_temp_nazendingenopvolging.npblad1` = 0
@@ -90,7 +94,10 @@ _AV_temp_nieuweleden wordt gevuld met de data uit het totaal bestand van de verw
 * * indien het lidnummer reeds bestaat in `_AV_temp_nazendingenopvolging` en `_AV_temp_nazendingenopvolging.npblad2` = 0
 * * * negeren
 
-![](https://github.com/axelvandencamp/VERZENDLIJSTEN/blob/20200421-ontwikkeling-VERZENDLIJST-nazendingen-en-opvolging/update%20recente%20leden.jpg)
+ook hier enkel voor 
+* alle huidige leden: actief, niet overleden en huidige lidmaatschap status IN ('paid','free','invoiced')
+* adres status <> 'adres verkeerd' en geen magazine gewenst niet waar
+
 ### EXPORT: verzendlijst
 ### EXPORT: `_AV_temp_nazendingenopvolging` + overschrijven upload file
 
